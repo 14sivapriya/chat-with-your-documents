@@ -115,6 +115,21 @@ The project requires the following environment variable:
 
 Never upload your `.env` file or expose your API key publicly.
 
+
+## 📸 Application Screenshots
+
+### 1. PDF Upload and Document Processing
+![PDF Upload](screenshots/s-1.png)
+
+### 2. Text Extraction and Chunking
+![Text Chunking](screenshots/s-2.png)
+
+### 3. Embedding Generation and Retrieval
+![Embedding Generation](screenshots/s-3.png)
+
+### 4. Chat with Your Document
+![Chat Interface](screenshots/s-4.png)
+
 ## 👨‍💻 Author
 
 Developed as an AI-powered document question-answering project using Retrieval-Augmented Generation (RAG).
